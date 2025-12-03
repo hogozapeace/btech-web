@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BTech (IT) — Department Website</title>
+  <meta name="description" content="BTech — Information Technology Department: programs, faculty, admissions, student projects." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0066CC;
+      --muted:#6b7280;
+      --bg:#edf1f2;
+      --card:#444d70;
+      --radius:14px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(0,102,204,0.08), rgba(0,102,204,0.02));backdrop-filter:saturate(120%);position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    nav{display:flex;gap:24px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:46px;height:46px;border-radius:10px;background:var(--accent);display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+    .nav-links{display:flex;gap:14px;align-items:center}
+    a.btn{padding:8px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    a.link{color:var(--muted);text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:48px 0}
+    .hero .eyebrow{color:var(--accent);font-weight:700}
+    .hero h1{font-size:34px;margin:8px 0}
+    .hero p{color:var(--muted);max-width:68ch}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+    .programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .program{padding:18px;border-radius:12px;border:1px solid rgba(2,6,23,0.04)}
+    .program h3{margin:8px 0}
+    .faculty-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .person{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#50606b,#f0f9ff);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{background:linear-gradient(180deg,#4e319e,#131a21);padding:18px;border-radius:12px;min-width:140px}
+    footer{padding:36px 0;color:var(--muted)}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(2,6,23,0.06);font-size:14px}
+    button[type=submit]{background:var(--accent);color:#252336;padding:10px 14px;border-radius:10px;border:0;font-weight:700}
+    @media (max-width:880px){.grid-2{grid-template-columns:1fr}.nav-links{display:none}.hero h1{font-size:28px}.container{padding:18px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo">IT</div>
+          <div>
+            <div style="font-weight:800">BTech — Information Technology</div>
+            <div style="font-size:12px;color:var(--muted)">Department of Computing & Applied Tech</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a class="link" href="#about">About</a>
+          <a class="link" href="#programs">Programs</a>
+          <a class="link" href="#faculty">Faculty</a>
+          <a class="link" href="#admissions">Admissions</a>
+          <a class="btn" href="#contact">Apply</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="grid-2">
+        <div>
+          <div class="eyebrow">Undergraduate Program</div>
+          <h1>Bachelor of Technology (Information Technology)</h1>
+          <p>Practical, industry-aligned BTech in Information Technology focused on software development, networks, cybersecurity, cloud computing and data systems. Build projects, intern with partners and graduate ready for the workforce.</p>
+          <p style="margin-top:16px">
+            <a class="btn" href="#admissions">Request Info</a>
+            <a class="link" style="margin-left:12px" href="#programs">View programs →</a>
+          </p>
+        </div>
+        <div class="card">
+          <h3>Quick facts</h3>
+          <div class="stats" style="margin-top:12px">
+            <div class="stat"><div style="font-size:18px;font-weight:700">4 years</div><div style="font-size:13px;color:var(--muted)">Program length</div></div>
+            <div class="stat"><div style="font-size:18px;font-weight:700">120+</div><div style="font-size:13px;color:var(--muted)">Credits</div></div>
+            <div class="stat"><div style="font-size:18px;font-weight:700">Industry Labs</div><div style="font-size:13px;color:var(--muted)">Modern infrastructure</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:18px">
+      <div class="card">
+        <h2>About the BTech (IT)</h2>
+        <p style="color:var(--muted)">The BTech in Information Technology equips students with hands-on skills in programming, networks, systems administration, cybersecurity and data engineering. The curriculum balances theoretical foundations with applied labs, group capstone projects and internship opportunities with industry partners.</p>
+      </div>
+    </section>
+
+    <section id="programs" style="margin-top:18px">
+      <h2>Core Tracks & Courses</h2>
+      <div class="programs" style="margin-top:12px">
+        <div class="program">
+          <h3>Software Engineering</h3>
+          <p style="color:var(--muted)">Programming, software architecture, web & mobile development, DevOps and project-based learning.</p>
+          <p style="margin-top:8px"><strong>Sample courses:</strong> Data Structures, Algorithms, Web Development, Software Testing.</p>
+        </div>
+        <div class="program">
+          <h3>Networks & Telecoms</h3>
+          <p style="color:var(--muted)">Routing, switching, wireless networks, network automation and performance tuning.</p>
+          <p style="margin-top:8px"><strong>Sample courses:</strong> Computer Networks, Network Security, Wireless Systems.</p>
+        </div>
+        <div class="program">
+          <h3>Cybersecurity</h3>
+          <p style="color:var(--muted)">Threat modeling, defensive security, digital forensics and secure coding practices.</p>
+          <p style="margin-top:8px"><strong>Sample courses:</strong> Applied Cryptography, Ethical Hacking, Incident Response.</p>
+        </div>
+        <div class="program">
+          <h3>Data Systems & Cloud</h3>
+          <p style="color:var(--muted)">Databases, cloud platforms, big data processing and analytics pipelines.</p>
+          <p style="margin-top:8px"><strong>Sample courses:</strong> Databases, Cloud Computing, Data Engineering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty" style="margin-top:18px">
+      <h2>Faculty & Staff</h2>
+      <div class="card" style="margin-top:12px">
+        <div class="faculty-list">
+          <div class="person">
+            <div class="avatar">AM</div>
+            <div>
+              <div style="font-weight:700">Dr. Alice Murenzi</div>
+              <div style="font-size:13px;color:var(--muted)">Head of Department — Networks & Security</div>
+            </div>
+          </div>
+          <div class="person">
+            <div class="avatar">BK</div>
+            <div>
+              <div style="font-weight:700">Mr. Benjamin Kayumba</div>
+              <div style="font-size:13px;color:var(--muted)">Senior Lecturer — Software Engineering</div>
+            </div>
+          </div>
+          <div class="person">
+            <div class="avatar">CR</div>
+            <div>
+              <div style="font-weight:700">Ms. Chantal Rwigema</div>
+              <div style="font-size:13px;color:var(--muted)">Lecturer — Data Systems</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" style="margin-top:18px">
+      <h2>Admissions & How to Apply</h2>
+      <div class="card" style="margin-top:12px">
+        <h3>Entry requirements</h3>
+        <ul style="color:var(--muted)">
+          <li>Secondary school certificate with mathematics and physics (or equivalent)</li>
+          <li>Minimum grade requirements as per the institution</li>
+          <li>Interview and placement test may be required</li>
+        </ul>
+        <h3>Application checklist</h3>
+        <ol style="color:var(--muted)">
+          <li>Completed application form</li>
+          <li>Certified transcripts</li>
+          <li>Two referees</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h2>Contact & Apply</h2>
+      <div class="grid-2" style="align-items:start">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <p style="color:var(--muted)">For enquiries about the program, admissions or partnerships, email <a href="mailto:info@btechit.example">info@btechit.example</a> or call +250 788 000 000.</p>
+          <h4 style="margin-top:12px">Office location</h4>
+          <p style="color:var(--muted)">Faculty of Engineering — Main Campus</p>
+        </div>
+
+        <div class="card">
+          <form id="applyForm">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+              <strong style="font-size:16px">Apply / Request Info</strong>
+            </div>
+            <div class="row">
+              <input type="text" id="fname" placeholder="First name" required />
+              <input type="text" id="lname" placeholder="Last name" required />
+            </div>
+            <div style="margin-top:8px">
+              <input type="email" id="email" placeholder="Email address" required />
+            </div>
+            <div style="margin-top:8px">
+              <select id="interest">
+                <option value="">Select interest</option>
+                <option>Software Engineering</option>
+                <option>Networks</option>
+                <option>Cybersecurity</option>
+                <option>Data & Cloud</option>
+              </select>
+            </div>
+            <div style="margin-top:8px">
+              <textarea id="message" rows="4" placeholder="Brief message (optional)"></textarea>
+            </div>
+            <div style="margin-top:12px;display:flex;justify-content:flex-end">
+              <button type="submit">Send</button>
+            </div>
+            <div id="formMsg" style="margin-top:8px;color:var(--muted);font-size:13px"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <div style="font-weight:800">BTech — Information Technology</div>
+          <div style="color:var(--muted);font-size:13px">© <span id="year"></span> All rights reserved</div>
+        </div>
+        <div style="color:var(--muted);font-size:13px">Follow us: LinkedIn · Twitter · Facebook</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple form handler (demo only): prevents submit and shows a message
+    document.getElementById('applyForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const fname = document.getElementById('fname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      if(!fname || !email){
+        document.getElementById('formMsg').textContent = 'Please fill in the required fields.';
+        return;
+      }
+      document.getElementById('formMsg').textContent = 'Thanks, '+fname+" — we'll contact you soon (demo).";
+      // In production, replace with fetch() to your backend endpoint.
+    });
+  </script>
+</body>
+</html>
